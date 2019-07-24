@@ -1,3 +1,5 @@
+# Users
+
 | column          	| type     	| constraints 	|
 |-----------------	|----------	|-------------	|
 | id              	| integer  	| not null    	|
@@ -8,3 +10,23 @@
 | created_at      	| datetime 	| not null    	|
 | updated_at      	| datetime 	| not null    	|
 
+# Comments
+
+| column     	| type     	| constraints 	|
+|------------	|----------	|-------------	|
+| id         	| integer  	| not null    	|
+| user_id    	| integer  	| not null    	|
+| photo_id   	| integer  	| not null    	|
+| body       	| text     	| not null    	|
+| created_at 	| datetime 	| not null    	|
+| updated_at 	| datetime 	| not null    	|
+
+# Likes
+
+| column     	| type     	| constraints 	|
+|------------	|----------	|-------------	|
+| id         	| integer  	| not null    	|
+| user_id    	| integer  	| not null    	|
+| photo_id   	| integer  	| not null    	|
+| created_at 	| datetime 	| not null    	|
+| updated_at 	| datetime 	| not null    	|
