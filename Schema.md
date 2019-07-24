@@ -30,3 +30,13 @@
 | photo_id   	| integer  	| not null    	|
 | created_at 	| datetime 	| not null    	|
 | updated_at 	| datetime 	| not null    	|
+
+# Following
+
+| column      	| type     	| constraints 	|
+|-------------	|----------	|-------------	|
+| id          	| integer  	| not null    	|
+| follower_id 	| integer  	| not null    	|
+| followed_id 	| integer  	| not null    	|
+| created_at  	| datetime 	| not null    	|
+| updated_at  	| datetime 	| not null    	|
