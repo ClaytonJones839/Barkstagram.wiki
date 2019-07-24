@@ -50,6 +50,6 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    gramForm: [“Must include picture“],
+    photoForm: [“Must include picture“],
   },
   session: { currentUserId: 25 }
