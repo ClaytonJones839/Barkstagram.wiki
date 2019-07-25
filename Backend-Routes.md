@@ -22,6 +22,6 @@
 ## likes
 * POST /api/likes/:id - likes a post
 * DELETE /api/likes/:id - removes a like
-## follow
+## following
 * POST /api/follows/:id - follows a user
 * DELETE /api/follows/:id - unfollows a user
