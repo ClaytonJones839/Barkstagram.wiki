@@ -17,14 +17,17 @@
     },
     photoLikes: {
       10: {
+        id: 1,
         likerId: 11,
         photoId: 1,
       },
       11: {
+        id: 2,
         likerId: 25,
         photoId: 1,
       },
       12: {
+        id: 3,
         likerId: 25,
         photoId: 3,
       },
@@ -32,14 +35,17 @@
   },
     photoComments: {
       10: {
+        id: 1,
         authorId: 11,
         body: 1
       },
       11: {
+        id: 2,
         authorId: 11,
         body: 1
       },
       12: {
+        id: 3,
         authorId: 11,
         body: 1
       },
