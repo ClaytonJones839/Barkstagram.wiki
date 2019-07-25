@@ -1,4 +1,4 @@
-# Users
+# `Users`
 
 | column          	| type     	| details 	|
 |-----------------	|----------	|-------------	|
@@ -9,13 +9,13 @@
 | session_token   	| string   	| not null    	|
 | created_at      	| datetime 	| not null    	|
 | updated_at      	| datetime 	| not null    	|
-### Associations
+### `Associations`
 * has many: posts
 * has many: followers
 * has many: follows
 * has many: likedPosts
 
-# Posts
+# `Posts`
 
 | column     	| type     	| details 	|
 |------------	|----------	|-------------	|
@@ -24,14 +24,14 @@
 | body       	| text     	| not null    	|
 | created_at 	| datetime 	| not null    	|
 | updated_at 	| datetime 	| not null    	|
-### References
+### `References`
 * user_id references a user
-### Associations
+### `Associations`
 * has one: author
 * has many: likers
 * has many: comments
 
-# Comments
+# `Comments`
 
 | column     	| type     	| details 	|
 |------------	|----------	|-------------	|
@@ -41,14 +41,14 @@
 | body       	| text     	| not null    	|
 | created_at 	| datetime 	| not null    	|
 | updated_at 	| datetime 	| not null    	|
-### References
+### `References`
 * post_id references a post
 * user_id references a user
-### Associations
+### `Associations`
 * has one: author
 * has one: post
 
-# Likes
+# `Likes`
 
 | column     	| type     	| details 	|
 |------------	|----------	|-------------	|
@@ -57,14 +57,14 @@
 | post_id   	| integer  	| not null, foreign key, index   	|
 | created_at 	| datetime 	| not null    	|
 | updated_at 	| datetime 	| not null    	|
-### References
+### `References`
 * post_id references a post
 * user_id references a user
-### Associations 
+### `Associations` 
 * has one: liker
 * has one: post
 
-# Following
+# `Following`
 
 | column      	| type     	| details 	|
 |-------------	|----------	|-------------	|
@@ -73,10 +73,10 @@
 | followed_id 	| integer  	| not null, foreign key, index   	|
 | created_at  	| datetime 	| not null    	|
 | updated_at  	| datetime 	| not null    	|
-### References
+### `References`
 * follower_id references a user
 * followed_id references a user
-### Associations 
+### `Associations` 
 * has one: follower
 * has one: followedUser
 
