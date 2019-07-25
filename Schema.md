@@ -10,6 +10,16 @@
 | created_at      	| datetime 	| not null    	|
 | updated_at      	| datetime 	| not null    	|
 
+# Photos
+
+| column     	| type     	| details 	|
+|------------	|----------	|-------------	|
+| id         	| integer  	| not null    	|
+| user_id    	| integer  	| not null    	|
+| body       	| text     	| not null    	|
+| created_at 	| datetime 	| not null    	|
+| updated_at 	| datetime 	| not null    	|
+
 # Comments
 
 | column     	| type     	| details 	|
