@@ -1,6 +1,6 @@
 # Users
 
-| column          	| type     	| constraints 	|
+| column          	| type     	| details 	|
 |-----------------	|----------	|-------------	|
 | id              	| integer  	| not null    	|
 | username        	| string   	| not null    	|
@@ -12,7 +12,7 @@
 
 # Comments
 
-| column     	| type     	| constraints 	|
+| column     	| type     	| details 	|
 |------------	|----------	|-------------	|
 | id         	| integer  	| not null    	|
 | user_id    	| integer  	| not null    	|
@@ -23,7 +23,7 @@
 
 # Likes
 
-| column     	| type     	| constraints 	|
+| column     	| type     	| details 	|
 |------------	|----------	|-------------	|
 | id         	| integer  	| not null    	|
 | user_id    	| integer  	| not null    	|
