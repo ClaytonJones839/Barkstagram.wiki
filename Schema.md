@@ -33,7 +33,7 @@
 
 # Following
 
-| column      	| type     	| constraints 	|
+| column      	| type     	| details 	|
 |-------------	|----------	|-------------	|
 | id          	| integer  	| not null    	|
 | follower_id 	| integer  	| not null    	|
