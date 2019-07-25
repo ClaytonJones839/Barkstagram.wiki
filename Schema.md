@@ -10,6 +10,11 @@
 | created_at      	| datetime 	| not null    	|
 | updated_at      	| datetime 	| not null    	|
 
+* has many: photos
+* has many: followers
+* has many: follows
+* has many: likedPhotos
+
 # Photos
 
 | column     	| type     	| details 	|
@@ -19,6 +24,10 @@
 | body       	| text     	| not null    	|
 | created_at 	| datetime 	| not null    	|
 | updated_at 	| datetime 	| not null    	|
+
+* has one: author
+* has many: likers
+* has many: comments
 
 # Comments
 
@@ -31,6 +40,9 @@
 | created_at 	| datetime 	| not null    	|
 | updated_at 	| datetime 	| not null    	|
 
+* has one: author
+* has one: photo
+
 # Likes
 
 | column     	| type     	| details 	|
@@ -41,6 +53,9 @@
 | created_at 	| datetime 	| not null    	|
 | updated_at 	| datetime 	| not null    	|
 
+* has one: liker
+* has one: photo
+
 # Following
 
 | column      	| type     	| details 	|
@@ -50,3 +65,6 @@
 | followed_id 	| integer  	| not null    	|
 | created_at  	| datetime 	| not null    	|
 | updated_at  	| datetime 	| not null    	|
+
+* has one: follower
+* has one: followedUser
