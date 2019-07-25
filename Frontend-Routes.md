@@ -1,30 +1,30 @@
-* Root
+* `Root`
   * App
     * NavBar
     * Main
     * Footer
 
-* /
+* `/`
   * root page
     * PostIndex
       * PhotoIndexItem
 
-* /login
+* `/login`
   * UserForm
 
-* /signup
+* `/signup`
   * UserForm
 
-* /users/:userId
+* `/users/:userId`
   * UserProfile
   * UserPostsIndex
     * UserPostsIndexItem
 
-* /posts/new
+* `/posts/new`
   * PostForm
 
-* /posts/:photoId
+* `/posts/:photoId`
   * PostShow
 
-* /posts/:photoId/edit
+* `/posts/:photoId/edit`
   * PostEditForm
