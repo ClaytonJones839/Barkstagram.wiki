@@ -72,6 +72,6 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    photoForm: [“Must include picture“],
+    postForm: [“Must include picture“],
   },
   session: { currentUserId: 25 }
